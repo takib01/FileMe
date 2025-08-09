@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FileMe</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'></svg>">
+    <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'></svg>">
+    <meta name="description" content="FileMe: End-to-end encrypted file sharing. Upload, share, and decrypt securely in your browser." />
+    <meta name="author" content="FileMe" />
+    <link rel="canonical" href="/" />
+
+    <meta property="og:title" content="FileMe — Encrypted File Sharing" />
+    <meta property="og:description" content="FileMe: End-to-end encrypted file sharing. Upload, share, and decrypt securely in your browser." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/public/placeholder.svg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@fileme" />
+    <meta name="twitter:image" content="/public/placeholder.svg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "FileMe",
+        "url": "/",
+        "description": "End-to-end encrypted file sharing in your browser."
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script>
+      // Force remove any existing favicons and set empty one
+      const existingFavicons = document.querySelectorAll('link[rel*="icon"]');
+      existingFavicons.forEach(favicon => favicon.remove());
+      
+      const newFavicon = document.createElement('link');
+      newFavicon.rel = 'icon';
+      newFavicon.href = 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg"></svg>';
+      document.head.appendChild(newFavicon);
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
